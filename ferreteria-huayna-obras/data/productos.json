@@ -1,0 +1,133 @@
+[{
+        "id": "prod-01",
+        "nombre": "Cemento Portland Tipo I (42.5 kg)",
+        "categoria": "Cemento y agregados",
+        "precio": 31.00,
+        "unidad": "Bolsa",
+        "destacado": true,
+        "descripcion": "Cemento de uso general ideal para cimentaciones, columnas, vigas, losas y tarrajeos estructurales.",
+        "imagen": "img/productos/cemento-portland.webp",
+        "alt": "Bolsa de cemento Portland de 42.5 kilogramos para construcción"
+    },
+    {
+        "id": "prod-02",
+        "nombre": "Arena gruesa de río",
+        "categoria": "Cemento y agregados",
+        "precio": 70.00,
+        "unidad": "m³",
+        "destacado": false,
+        "descripcion": "Arena gruesa limpia y libre de impurezas para preparación de concreto y mortero de asentado.",
+        "imagen": "img/productos/arena-gruesa.webp",
+        "alt": "Montículo de arena gruesa seleccionada para mezcla de concreto"
+    },
+    {
+        "id": "prod-03",
+        "nombre": "Piedra chancada de 1/2 pulgada",
+        "categoria": "Cemento y agregados",
+        "precio": 85.00,
+        "unidad": "m³",
+        "destacado": false,
+        "descripcion": "Agregado grueso triturado de alta resistencia mecánica para vaciado de techos y zapatas.",
+        "imagen": "img/productos/piedra-chancada.webp",
+        "alt": "Piedra chancada de media pulgada para preparación de concreto"
+    },
+    {
+        "id": "prod-04",
+        "nombre": "Fierro corrugado 1/2\" (Varilla 9 m)",
+        "categoria": "Fierro y ladrillos",
+        "precio": 39.00,
+        "unidad": "Varilla",
+        "destacado": true,
+        "descripcion": "Varilla de acero corrugado grado 60 de 9 metros para refuerzo estructural antisísmico.",
+        "imagen": "img/productos/fierro-corrugado.webp",
+        "alt": "Atado de varillas de fierro corrugado de media pulgada"
+    },
+    {
+        "id": "prod-05",
+        "nombre": "Ladrillo King Kong 18 huecos",
+        "categoria": "Fierro y ladrillos",
+        "precio": 1050.00,
+        "unidad": "Millar",
+        "destacado": true,
+        "descripcion": "Ladrillo de arcilla cocida de alta resistencia para muros portantes y tabiquería estructural.",
+        "imagen": "img/productos/ladrillo-king-kong.webp",
+        "alt": "Bloques de ladrillo King Kong de 18 huecos apilados en almacén"
+    },
+    {
+        "id": "prod-06",
+        "nombre": "Alambre negro recocido N.° 16",
+        "categoria": "Fierro y ladrillos",
+        "precio": 6.00,
+        "unidad": "kg",
+        "destacado": false,
+        "descripcion": "Alambre flexible de acero recocido para amarre de armaduras de fierro y encofrados.",
+        "imagen": "img/productos/alambre-negro.webp",
+        "alt": "Rollo de alambre negro recocido número 16 para amarre de fierro"
+    },
+    {
+        "id": "prod-07",
+        "nombre": "Tubo PVC desagüe 4\" (3 metros)",
+        "categoria": "Gasfitería y electricidad",
+        "precio": 26.00,
+        "unidad": "Tubo",
+        "destacado": false,
+        "descripcion": "Tubería sanitaria de PVC liviano de 4 pulgadas con campana para redes de desagüe domiciliario.",
+        "imagen": "img/productos/tubo-pvc.webp",
+        "alt": "Tubos de PVC gris de 4 pulgadas para instalaciones de desagüe"
+    },
+    {
+        "id": "prod-08",
+        "nombre": "Cable eléctrico THW 2.5 mm²",
+        "categoria": "Gasfitería y electricidad",
+        "precio": 2.20,
+        "unidad": "Metro",
+        "destacado": false,
+        "descripcion": "Conductor de cobre electrolítico con aislamiento termoplástico para circuitos de tomacorrientes.",
+        "imagen": "img/productos/cable-electrico.webp",
+        "alt": "Rollo de cable eléctrico de cobre de 2.5 milímetros cuadrados"
+    },
+    {
+        "id": "prod-09",
+        "nombre": "Interruptor simple empotrable",
+        "categoria": "Gasfitería y electricidad",
+        "precio": 7.00,
+        "unidad": "Unidad",
+        "destacado": false,
+        "descripcion": "Placa con dado interruptor unipolar de 10A/250V en acabado blanco mate de alta durabilidad.",
+        "imagen": "img/productos/interruptor-simple.webp",
+        "alt": "Interruptor eléctrico simple de pared color blanco"
+    },
+    {
+        "id": "prod-10",
+        "nombre": "Pintura látex blanco mate (Galón)",
+        "categoria": "Pinturas y herramientas",
+        "precio": 58.00,
+        "unidad": "Galón",
+        "destacado": false,
+        "descripcion": "Pintura látex lavable de alto cubrimiento y rápido secado para interiores y exteriores.",
+        "imagen": "img/productos/pintura-latex.webp",
+        "alt": "Balde de un galón de pintura látex color blanco para muros"
+    },
+    {
+        "id": "prod-11",
+        "nombre": "Martillo de carpintero mango fibra",
+        "categoria": "Pinturas y herramientas",
+        "precio": 28.00,
+        "unidad": "Unidad",
+        "destacado": false,
+        "descripcion": "Martillo de uña curva en acero forjado de 20 oz con mango ergonómico antideslizante.",
+        "imagen": "img/productos/martillo-carpintero.webp",
+        "alt": "Martillo de carpintero con cabeza de acero y mango ergonómico"
+    },
+    {
+        "id": "prod-12",
+        "nombre": "Carretilla buggy reforzada 80 L",
+        "categoria": "Pinturas y herramientas",
+        "precio": 210.00,
+        "unidad": "Unidad",
+        "destacado": true,
+        "descripcion": "Carretilla de tolva metálica profunda con llanta neumática reforzada para transporte de mezcla y agregados.",
+        "imagen": "img/productos/carretilla-buggy.webp",
+        "alt": "Carretilla buggy metálica reforzada para transporte de materiales de obra"
+    }
+]
